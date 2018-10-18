@@ -2,7 +2,10 @@
 
 ## Usage domain
 
-*add additional domains here*
+- bit permutation
+- LUT input permutations
+- bitboards (e.g. for chess engines)
+- *add additional domains here*
 
 ## Comments
 

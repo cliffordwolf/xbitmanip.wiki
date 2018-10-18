@@ -2,7 +2,9 @@
 
 ## Usage domain
 
-*add additional domains here*
+- FP emulation
+- Hamming distance, parity
+- *add additional domains here*
 
 ## Comments
 

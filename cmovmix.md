@@ -2,7 +2,8 @@
 
 ## Usage domain
 
-*add additional domains here*
+- branchless compute kernels
+- *add additional domains here*
 
 ## Comments
 

@@ -2,7 +2,9 @@
 
 ## Usage domain
 
-*add additional domains here*
+- mask generation
+- bit permutation
+- *add additional domains here*
 
 ## Comments
 

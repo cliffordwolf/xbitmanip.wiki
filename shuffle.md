@@ -5,7 +5,7 @@
 - bit permutation
 - LUT input permutations
 - bitboards (e.g. chess engines)
-- *add additional domains here*
+- *add additional applications here*
 
 ## Comments
 

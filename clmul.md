@@ -5,7 +5,7 @@
 - CRC and CRC-like applications
 - Hashing, PRNG
 - Gray decode
-- *add additional domains here*
+- *add additional applications here*
 
 ## Comments
 

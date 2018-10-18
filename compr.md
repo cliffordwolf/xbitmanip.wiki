@@ -2,7 +2,7 @@
 
 ## Applications
 
-*add additional domains here*
+*add additional applications here*
 
 ## Comments
 

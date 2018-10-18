@@ -4,7 +4,7 @@
 
 - bit permutation
 - protocol encode/decode
-- *add additional domains here*
+- *add additional applications here*
 
 ## Comments
 

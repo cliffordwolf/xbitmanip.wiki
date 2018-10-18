@@ -4,7 +4,7 @@
 
 - FP emulation
 - Hamming distance, parity
-- *add additional domains here*
+- *add additional applications here*
 
 ## Comments
 

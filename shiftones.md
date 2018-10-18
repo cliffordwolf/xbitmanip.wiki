@@ -3,7 +3,7 @@
 ## Applications
 
 - mask generation
-- *add additional domains here*
+- *add additional applications here*
 
 ## Comments
 

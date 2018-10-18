@@ -5,7 +5,7 @@
 - branchless code
 - saturated arithmetic
 - absolute value
-- *add additional domains here*
+- *add additional applications here*
 
 ## Comments
 

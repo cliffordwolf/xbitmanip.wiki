@@ -4,7 +4,7 @@
 
 - branchless code
 - bit permutations (butterfly networks, etc)
-- *add additional domains here*
+- *add additional applications here*
 
 ## Comments
 

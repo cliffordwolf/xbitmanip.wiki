@@ -4,7 +4,7 @@
 
 - mask generation
 - bit permutation
-- *add additional domains here*
+- *add additional applications here*
 
 ## Comments
 

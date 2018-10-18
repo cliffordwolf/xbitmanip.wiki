@@ -1,4 +1,4 @@
-**Welcome to the xbitmanip wiki!** This is where we collect feedback to individual instructions. Please feel free to *add* remarks and notes to the pages describing the individual instructions, but be conservative when it comes to editing other peoples remarks. Clifford might do some "wiki gardening" when moving remarks to the document itself.
+**Welcome to the xbitmanip wiki!** This is where we collect feedback to individual instructions. Please feel free to add remarks and notes to the pages describing the individual instructions as you see fit, but be conservative when it comes to editing other peoples remarks. Clifford might do some "wiki gardening" when moving remarks to the main document itself. Please do not add additional pages and/or instructions without discussion on the workgroup mailing list.
 
 Discussion of individual instructions:
 

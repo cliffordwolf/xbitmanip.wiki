@@ -1,5 +1,11 @@
 # Rotate shift (rol, ror, rori)
 
+## Usage domain
+
+*add additional domains here*
+
+## Comments
+
 Imo they are "standard" bitmanip instructions and inclusion in the base bitmanip ISA is a no-brainer.
 
 ~ Clifford

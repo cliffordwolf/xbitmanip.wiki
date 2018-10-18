@@ -2,7 +2,9 @@
 
 ## Usage domain
 
-*add additional domains here*
+- bit permutation
+- find Nth set bit (aka "select")
+- *add additional domains here*
 
 ## Comments
 

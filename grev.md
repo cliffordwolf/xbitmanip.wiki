@@ -2,7 +2,11 @@
 
 ## Usage domain
 
-*add additional domains here*
+- bit permutation
+- endian-swapping (e.g. for big-endian)
+- bit reversal (e.g. for FFT)
+- bitboards (e.g. for chess engines)
+- *add additional domains here*
 
 ## Comments
 

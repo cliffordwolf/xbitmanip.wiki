@@ -2,7 +2,8 @@
 
 ## Usage domain
 
-*add additional domains here*
+- MIX pattern, applying masks
+- *add additional domains here*
 
 ## Comments
 

@@ -2,7 +2,15 @@
 
 ## Usage domain
 
-*add additional domains here*
+- bit permutation (within bytes)
+- byte permutation
+- bit duplication (within bytes)
+- byte duplication
+- many xor / many or (think "vector lite")
+- full NxM bit matrix multiply (using many 8x8 ops)
+- searching (finding zero bytes in 8-byte chunk)
+- linear algebra in GF(2)
+- *add additional domains here*
 
 ## Comments
 

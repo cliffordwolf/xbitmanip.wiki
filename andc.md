@@ -4,6 +4,7 @@
 
 - MIX pattern
 - applying masks
+- And-inverter-graphs
 - *add additional domains here*
 
 ## Comments

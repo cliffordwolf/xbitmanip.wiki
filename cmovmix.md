@@ -2,7 +2,8 @@
 
 ## Usage domain
 
-- branchless compute kernels
+- branchless code
+- bit permutations (butterfly networks, etc)
 - *add additional domains here*
 
 ## Comments

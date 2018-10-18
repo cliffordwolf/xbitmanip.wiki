@@ -2,7 +2,8 @@
 
 ## Usage domain
 
-*add additional domains here*
+- mask generation
+- *add additional domains here*
 
 ## Comments
 

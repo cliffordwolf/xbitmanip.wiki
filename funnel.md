@@ -2,7 +2,10 @@
 
 ## Usage domain
 
-*add additional domains here*
+- mask generation
+- bit/byte permutations on >XLEN blocks
+- consuming a non-byte-aligned bit-stream of variable-length words
+- *add additional domains here*
 
 ## Comments
 

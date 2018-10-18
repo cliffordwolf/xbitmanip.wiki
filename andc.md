@@ -2,7 +2,8 @@
 
 ## Applications
 
-- MIX pattern, applying masks
+- MIX pattern
+- applying masks
 - *add additional domains here*
 
 ## Comments

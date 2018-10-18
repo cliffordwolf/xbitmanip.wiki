@@ -1,6 +1,6 @@
 # Shift ones (slo, sloi, sro, sroi)
 
-## Usage domain
+## Applications
 
 - mask generation
 - *add additional domains here*

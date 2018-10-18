@@ -1,6 +1,6 @@
 # Min/max instructions (min, max, minu, maxu)
 
-## Usage domain
+## Applications
 
 - branchless code
 - saturated arithmetic

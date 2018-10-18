@@ -1,6 +1,6 @@
 # Bit fields (bfext, clri, maki, bfxp)
 
-## Usage domain
+## Applications
 
 - bit permutation
 - protocol encode/decode

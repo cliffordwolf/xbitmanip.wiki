@@ -1,6 +1,6 @@
 # Generalized Shuffle (shfl, unshfl, shfli, unshfli)
 
-## Usage domain
+## Applications
 
 - bit permutation
 - LUT input permutations

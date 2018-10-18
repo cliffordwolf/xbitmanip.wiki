@@ -1,6 +1,6 @@
 # And-with-complement (andc)
 
-## Usage domain
+## Applications
 
 - MIX pattern, applying masks
 - *add additional domains here*

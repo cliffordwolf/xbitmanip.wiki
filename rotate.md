@@ -1,6 +1,6 @@
 # Rotate shift (rol, ror, rori)
 
-## Usage domain
+## Applications
 
 - mask generation
 - bit permutation

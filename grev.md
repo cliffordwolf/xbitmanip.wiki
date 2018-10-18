@@ -1,6 +1,6 @@
 # Generalized Reverse (grev, grevi)
 
-## Usage domain
+## Applications
 
 - bit permutation
 - endian-swapping (e.g. for big-endian)

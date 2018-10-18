@@ -1,6 +1,6 @@
 # Bit-matrix operations (bmatxor, bmator, bitmatflip)
 
-## Usage domain
+## Applications
 
 - bit permutation (within bytes)
 - byte permutation

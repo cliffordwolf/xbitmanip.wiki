@@ -1,6 +1,6 @@
 # Bit count (clz, ctz, pcnt)
 
-## Usage domain
+## Applications
 
 - FP emulation
 - Hamming distance, parity

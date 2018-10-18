@@ -1,6 +1,6 @@
 # Bit Extract/Deposit (bext, bdep)
 
-## Usage domain
+## Applications
 
 - bit permutation
 - find Nth set bit (aka "select")

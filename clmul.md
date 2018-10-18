@@ -1,6 +1,6 @@
 # Carry-less multiply (clmul, clmulh)
 
-## Usage domain
+## Applications
 
 - CRC and CRC-like applications
 - Hashing, PRNG

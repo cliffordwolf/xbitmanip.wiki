@@ -1,6 +1,6 @@
 # Compressed instructions
 
-## Usage domain
+## Applications
 
 *add additional domains here*
 

@@ -1,6 +1,6 @@
 # Funnel shift (fsl, fsr)
 
-## Usage domain
+## Applications
 
 - mask generation
 - bit/byte permutations on >XLEN blocks

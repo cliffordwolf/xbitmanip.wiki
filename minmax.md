@@ -2,7 +2,9 @@
 
 ## Usage domain
 
-- branchless compute kernels
+- branchless code
+- saturated arithmetic
+- absolute value
 - *add additional domains here*
 
 ## Comments

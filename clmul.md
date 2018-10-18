@@ -2,11 +2,14 @@
 
 ## Usage domain
 
-*add additional domains here*
+- CRC and CRC-like applications
+- Hashing, PRNG
+- Gray decode
+- *add additional domains here*
 
 ## Comments
 
-The crypto extension will provide a vectorized clmul instruction. I think it would make sense for the "full" version of the B extension to include a scalar carry-less multiply for applications such as CRC, hashing, and gray decode.
+The crypto extension will provide a vectorized clmul instruction. I think it would make sense for the "full" version of the B extension to include a scalar carry-less multiply.
 
 ~ Clifford
 

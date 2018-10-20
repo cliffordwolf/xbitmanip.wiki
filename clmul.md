@@ -2,7 +2,7 @@
 
 ## Applications
 
-- CRC and CRC-like applications
+- CRC and CRC-like ("industry") algorithms
 - Hashing, PRNG
 - Gray decode
 - *add additional applications here*

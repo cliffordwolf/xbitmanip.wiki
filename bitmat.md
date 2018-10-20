@@ -10,6 +10,7 @@
 - full NxM bit matrix multiply (using many 8x8 ops)
 - searching (finding zero bytes in 8-byte chunk)
 - linear algebra in GF(2)
+- arithmetic in GF(2<sup>k</sup>) with k &le; 8
 - *add additional applications here*
 
 ## Comments

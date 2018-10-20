@@ -5,7 +5,8 @@
 - MIX pattern
 - applying masks
 - And-inverter-graph evaluation
-- SHA-3 (25x in each round, 24 rounds per block)
+- SHA-2 (1x in each round, &#x2248; 3% of operations)
+- SHA-3 (25x in each round, &#x2248; 10% of operations)
 - *add additional applications here*
 
 ## Comments

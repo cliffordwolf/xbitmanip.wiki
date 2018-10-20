@@ -4,7 +4,8 @@
 
 - MIX pattern
 - applying masks
-- And-inverter-graphs
+- And-inverter-graph evaluation
+- SHA-3 (25x in each round, 24 rounds per block)
 - *add additional applications here*
 
 ## Comments

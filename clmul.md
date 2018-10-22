@@ -1,4 +1,5 @@
 # Carry-less multiply (clmul, clmulh)
+Also known as _binary polynomial multiplication_
 
 ## Applications
 
@@ -13,4 +14,5 @@ The crypto extension will provide a vectorized clmul instruction. I think it wou
 
 ~ Clifford
 
-*add your comments here*
+What bit widths are most useful for these instructions? 8, 16, 32, 64?
+If we offer CRC32, does that change which widths are useful?

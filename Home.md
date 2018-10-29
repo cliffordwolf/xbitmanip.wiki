@@ -13,6 +13,7 @@ Discussion of individual instructions:
 - [Conditional mix/move (cmix, cmov, cseln, cselz, mvnez, mveqz)](cmovmix)
 - [Min/max instructions (min, max, minu, maxu)](minmax)
 - [Carry-less multiply (clmul, clmulh)](clmul)
+- [CRC (crc32[whb], crc32c[whb])](crc)
 - [Bit-matrix operations (bmatxor, bmator, bitmatflip)](bitmat)
 - [Funnel shift (fsl, fsr)](funnel)
 - [Compressed instructions](compr)
